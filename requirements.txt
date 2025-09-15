@@ -1,0 +1,11 @@
+transformers>=4.34.0
+torch
+accelerate
+sentencepiece
+sentence-transformers
+faiss-cpu
+huggingface-hub
+python-dotenv
+huggingface_hub[hf_xet]
+numpy
+
